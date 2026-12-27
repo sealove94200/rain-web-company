@@ -1,0 +1,18 @@
+app = "visa-uye"
+primary_region = "lhr"
+
+[build]
+image = "ghcr.io/sealove94200/rain-web-company:latest"
+
+[http_service]
+auto_start_machines = true
+auto_stop_machines = false
+force_https = true
+internal_port = 3000
+min_machines_running = 1
+processes = [ "app" ]
+
+[[vm]]
+cpu_kind = "shared"
+cpus = 1
+memory_mb = 256
